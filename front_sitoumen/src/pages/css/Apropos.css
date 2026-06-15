@@ -1,0 +1,312 @@
+.apropos-page {
+  --ap-bg: #f6f8f5;
+  --ap-surface: #ffffff;
+  --ap-text: #13211a;
+  --ap-muted: #5a7265;
+  --ap-primary: #176d47;
+  --ap-primary-dark: #114f34;
+  --ap-accent: #f2b246;
+  --ap-line: rgba(18, 39, 30, 0.12);
+  background: radial-gradient(circle at 8% -10%, rgba(23, 109, 71, 0.14), transparent 38%), var(--ap-bg);
+  color: var(--ap-text);
+}
+
+.apropos-hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(125deg, #0e3324 0%, #185238 52%, #216a49 100%);
+  color: #eefaf4;
+}
+
+.apropos-hero-inner {
+  position: relative;
+  z-index: 2;
+  padding-top: clamp(5rem, 10vw, 7rem);
+  padding-bottom: clamp(3rem, 6vw, 4.6rem);
+}
+
+.apropos-kicker {
+  display: inline-block;
+  margin: 0 0 0.9rem;
+  padding: 0.42rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid rgba(238, 249, 242, 0.4);
+  background: rgba(248, 252, 249, 0.1);
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.apropos-hero h1 {
+  max-width: 900px;
+  margin: 0;
+  color: #f2fbf6;
+  font-size: clamp(1.9rem, 5vw, 3.4rem);
+  line-height: 1.1;
+  font-weight: 800;
+}
+
+.apropos-hero p {
+  max-width: 720px;
+  margin: 1rem 0 0;
+  color: rgba(238, 249, 242, 0.9);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+.apropos-hero-actions {
+  margin-top: 1.6rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.apropos-btn-main,
+.apropos-btn-ghost,
+.apropos-btn-ghost-dark {
+  border-radius: 999px;
+  font-weight: 700;
+  padding: 0.66rem 1.3rem;
+  transition: transform 0.28s ease, box-shadow 0.28s ease, background 0.28s ease;
+}
+
+.apropos-btn-main {
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: var(--ap-accent);
+  color: #332505;
+}
+
+.apropos-btn-main:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(242, 178, 70, 0.33);
+}
+
+.apropos-btn-ghost {
+  border: 1px solid rgba(240, 249, 244, 0.48);
+  color: #f0faf5;
+  background: rgba(248, 252, 249, 0.08);
+}
+
+.apropos-btn-ghost:hover,
+.apropos-btn-ghost-dark:hover {
+  transform: translateY(-2px);
+}
+
+.apropos-hero-glow {
+  position: absolute;
+  border-radius: 999px;
+  pointer-events: none;
+  filter: blur(8px);
+  animation: aproposFloat 8s ease-in-out infinite;
+}
+
+.apropos-hero-glow-a {
+  width: 260px;
+  height: 260px;
+  top: -20px;
+  right: 12%;
+  background: rgba(242, 178, 70, 0.26);
+}
+
+.apropos-hero-glow-b {
+  width: 180px;
+  height: 180px;
+  bottom: -35px;
+  right: 28%;
+  background: rgba(144, 227, 186, 0.2);
+  animation-delay: 1.3s;
+}
+
+.apropos-section {
+  padding: clamp(2.8rem, 6vw, 4.8rem) 0;
+}
+
+.apropos-block {
+  max-width: 860px;
+}
+
+.apropos-tag {
+  margin: 0 0 0.55rem;
+  color: var(--ap-primary);
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+
+.apropos-block h2,
+.apropos-cta h2 {
+  margin: 0;
+  color: #14251d;
+  font-size: clamp(1.35rem, 2.7vw, 2.15rem);
+  line-height: 1.22;
+}
+
+.apropos-block p,
+.apropos-cta p {
+  margin-top: 0.9rem;
+  color: var(--ap-muted);
+  line-height: 1.65;
+}
+
+.apropos-values {
+  margin-top: 1.2rem;
+}
+
+.apropos-card {
+  height: 100%;
+  background: var(--ap-surface);
+  border: 1px solid var(--ap-line);
+  border-radius: 18px;
+  padding: 1.2rem;
+  box-shadow: 0 8px 25px rgba(10, 34, 23, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.apropos-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 34px rgba(9, 30, 21, 0.14);
+}
+
+.apropos-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 0.75rem;
+  background: linear-gradient(145deg, #e5f4ea, #f4faf6);
+  color: var(--ap-primary);
+  font-size: 1.1rem;
+}
+
+.apropos-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.45rem;
+}
+
+.apropos-card p {
+  margin: 0;
+  color: var(--ap-muted);
+}
+
+.apropos-stats-wrap {
+  padding-top: 0;
+}
+
+.apropos-stats {
+  background: linear-gradient(140deg, #ffffff 0%, #f8fbf8 100%);
+  border: 1px solid var(--ap-line);
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(9, 31, 22, 0.08);
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+.apropos-stats article {
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid rgba(18, 39, 30, 0.08);
+  padding: 0.9rem;
+}
+
+.apropos-stats strong {
+  display: block;
+  font-size: 1.45rem;
+  color: var(--ap-primary-dark);
+}
+
+.apropos-stats span {
+  display: block;
+  color: var(--ap-muted);
+  margin-top: 0.2rem;
+  font-size: 0.92rem;
+}
+
+.apropos-cta {
+  background: linear-gradient(135deg, #f1f7f3 0%, #ffffff 100%);
+  border: 1px solid var(--ap-line);
+  border-radius: 24px;
+  padding: clamp(1rem, 3vw, 1.65rem);
+  box-shadow: 0 12px 28px rgba(8, 29, 20, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.apropos-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.apropos-btn-ghost-dark {
+  border: 1px solid rgba(21, 77, 52, 0.3);
+  color: var(--ap-primary-dark);
+  background: #f2faf5;
+}
+
+.apropos-reveal {
+  opacity: 0;
+  transform: translateY(24px) scale(0.985);
+  filter: blur(4px);
+  transition: opacity 0.8s ease, transform 0.8s ease, filter 0.8s ease;
+  transition-delay: var(--delay, 0ms);
+}
+
+.apropos-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+
+@keyframes aproposFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .apropos-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .apropos-cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 576px) {
+  .apropos-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .apropos-hero-actions .btn,
+  .apropos-cta-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .apropos-hero-glow,
+  .apropos-reveal,
+  .apropos-card,
+  .apropos-btn-main,
+  .apropos-btn-ghost,
+  .apropos-btn-ghost-dark {
+    animation: none !important;
+    transition: none !important;
+    transform: none !important;
+    filter: none !important;
+    opacity: 1 !important;
+  }
+}

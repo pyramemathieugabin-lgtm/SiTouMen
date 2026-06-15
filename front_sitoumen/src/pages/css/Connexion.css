@@ -1,0 +1,94 @@
+/* Connexion.css */
+
+.bg-gradient {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+}
+
+.card {
+  border-radius: 10px;
+}
+
+.nav-pills .nav-link {
+  border-radius: 5px;
+  color: #333;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav-pills .nav-link.active {
+  background-color: #28a745;
+}
+
+.form-control-lg, .form-select-lg {
+  border-radius: 5px;
+  border: 1px solid #dee2e6;
+  padding: 0.75rem 1rem;
+}
+
+.form-control-lg:focus, .form-select-lg:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+.guide-onboarding-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 1rem;
+}
+
+.guide-onboarding-summary {
+  background: #ffffff;
+  border: 1px solid #dfe4e1;
+  border-radius: 14px;
+  padding: 1rem;
+  height: fit-content;
+  box-shadow: none;
+}
+
+.guide-onboarding-summary-label {
+  color: #616c64;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.guide-onboarding-summary-value {
+  margin-top: 0.3rem;
+  font-size: 1.5rem;
+  line-height: 1;
+  color: #27342d;
+  font-weight: 600;
+}
+
+.guide-onboarding-summary-sub {
+  margin-top: 0.45rem;
+  font-size: 0.8rem;
+  color: #7a847d;
+}
+
+.guide-onboarding-form {
+  background: #ffffff;
+  border: 1px solid #dfe4e1;
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: none;
+}
+
+.guide-onboarding-section-title {
+  margin-bottom: 0.65rem;
+  color: #2f3c35;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid #ebefec;
+}
+
+.guide-onboarding-chip-group .btn {
+  border-radius: 999px;
+  font-weight: 500;
+}
+
+@media (max-width: 992px) {
+  .guide-onboarding-layout {
+    grid-template-columns: 1fr;
+  }
+}
